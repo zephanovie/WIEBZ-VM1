@@ -7,7 +7,7 @@ A vertical mouse with i kinda ergonomic design...the mouse uses a PMW3360 optica
 ### Main Board
 
 #### Rp2040 zero
-![](/Images/Main-Board/MCU.png)
+![](Images/Button-Board/MCU.png)
 
 #### Voltage Regulator
 ![](/Images/Main-Board/TPS73601(A-1.9v).png)
