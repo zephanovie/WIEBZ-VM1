@@ -100,3 +100,12 @@ https://lapse.hackclub.com/timelapse/N8NL-ZU-2BhG
 
 **Total Time Spent: 37m**
 
+# 12th December, 2026
+Its been long i journaled on this project....it was on a pause becuase of my keyboard build....so today i just cutout the holes for the sensor on the cad and made a mmount for the main PCB and cutout the spaces for button and scroll wheel 
+
+https://lapse.hackclub.com/timelapse/Ptoodqhxz6Er
+
+![](/Images/CAD/CAD004.png)
+![](/Images/CAD/CAD003.png)
+
+**Total Time Spent: 2h 20m**
