@@ -1,5 +1,5 @@
 # WIEBZ-VM1
-A vertical mouse with i kinda ergonomic design...the mouse uses a PMW3360 optical sensor with a rp2040 zero controller...it will be an eight button mouse (because why not) for the firmware....!!*UNKNOWN INFORMATION*!!...at least for now 
+A vertical mouse with i kinda ergonomic design...the mouse uses a PMW3360 optical sensor with a rp2040 zero controller...it will be an eight button mouse (because why not) for the firmware....!!*UNKNOWN INFORMATION*!!...at least for now...the PCB was made in kicad and the case was made in Autodesk Fusion
 
 
 # Images
